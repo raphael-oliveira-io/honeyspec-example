@@ -1,0 +1,7 @@
+bin/
+obj/
+.vs/
+TestResults/
+
+# Written by the app on every run.
+market-totals.html

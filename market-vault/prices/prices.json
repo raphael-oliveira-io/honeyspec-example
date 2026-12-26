@@ -1,0 +1,191 @@
+{
+  "currency": "EUR",
+  "supermarkets": [
+    {
+      "id": "greenbasket",
+      "name": "Greenbasket"
+    },
+    {
+      "id": "corner-fresh",
+      "name": "Corner Fresh"
+    },
+    {
+      "id": "maxisave",
+      "name": "Maxisave"
+    }
+  ],
+  "products": [
+    {
+      "id": "alba-semi-skimmed-milk-1l",
+      "name": "Alba semi-skimmed milk 1 L",
+      "prices": [
+        {
+          "supermarketId": "greenbasket",
+          "regularPrice": 1.15,
+          "promotionalPrice": 0.99
+        },
+        {
+          "supermarketId": "corner-fresh",
+          "regularPrice": 1.29
+        },
+        {
+          "supermarketId": "maxisave",
+          "regularPrice": 1.05
+        }
+      ]
+    },
+    {
+      "id": "graneiro-white-rice-1kg",
+      "name": "Graneiro white rice 1 kg",
+      "prices": [
+        {
+          "supermarketId": "greenbasket",
+          "regularPrice": 1.89
+        },
+        {
+          "supermarketId": "corner-fresh",
+          "regularPrice": 2.15
+        },
+        {
+          "supermarketId": "maxisave",
+          "regularPrice": 1.69
+        }
+      ]
+    },
+    {
+      "id": "nonna-lia-spaghetti-500g",
+      "name": "Nonna Lia spaghetti 500 g",
+      "prices": [
+        {
+          "supermarketId": "greenbasket",
+          "regularPrice": 1.19
+        },
+        {
+          "supermarketId": "corner-fresh",
+          "regularPrice": 1.35
+        },
+        {
+          "supermarketId": "maxisave",
+          "regularPrice": 0.99
+        }
+      ]
+    },
+    {
+      "id": "olivar-olive-oil-750ml",
+      "name": "Olivar extra virgin olive oil 750 ml",
+      "prices": [
+        {
+          "supermarketId": "greenbasket",
+          "regularPrice": 8.29
+        },
+        {
+          "supermarketId": "corner-fresh",
+          "regularPrice": 9.79
+        },
+        {
+          "supermarketId": "maxisave",
+          "regularPrice": 8.49,
+          "promotionalPrice": 7.49
+        }
+      ]
+    },
+    {
+      "id": "quinta-eggs-12",
+      "name": "Quinta free-range eggs, 12",
+      "prices": [
+        {
+          "supermarketId": "greenbasket",
+          "regularPrice": 3.29
+        },
+        {
+          "supermarketId": "corner-fresh",
+          "regularPrice": 2.95
+        },
+        {
+          "supermarketId": "maxisave",
+          "regularPrice": 3.09
+        }
+      ]
+    },
+    {
+      "id": "torra-ground-coffee-250g",
+      "name": "Torra ground coffee 250 g",
+      "prices": [
+        {
+          "supermarketId": "greenbasket",
+          "regularPrice": 4.49
+        },
+        {
+          "supermarketId": "corner-fresh",
+          "regularPrice": 4.99,
+          "promotionalPrice": 3.99
+        }
+      ]
+    },
+    {
+      "id": "alba-butter-250g",
+      "name": "Alba butter 250 g",
+      "prices": [
+        {
+          "supermarketId": "greenbasket",
+          "regularPrice": 2.79
+        },
+        {
+          "supermarketId": "corner-fresh",
+          "regularPrice": 2.99,
+          "promotionalPrice": 2.79
+        },
+        {
+          "supermarketId": "maxisave",
+          "regularPrice": 2.59
+        }
+      ]
+    },
+    {
+      "id": "maren-tuna-olive-oil-120g",
+      "name": "Maren tuna in olive oil 120 g",
+      "prices": [
+        {
+          "supermarketId": "greenbasket",
+          "regularPrice": 1.79
+        },
+        {
+          "supermarketId": "maxisave",
+          "regularPrice": 1.65
+        }
+      ]
+    },
+    {
+      "id": "horta-chopped-tomatoes-400g",
+      "name": "Horta chopped tomatoes 400 g",
+      "prices": [
+        {
+          "supermarketId": "greenbasket",
+          "regularPrice": 0.79
+        },
+        {
+          "supermarketId": "corner-fresh",
+          "regularPrice": 1.09
+        },
+        {
+          "supermarketId": "maxisave",
+          "regularPrice": 0.85
+        }
+      ]
+    },
+    {
+      "id": "brisa-washing-up-liquid-500ml",
+      "name": "Brisa washing-up liquid 500 ml",
+      "prices": [
+        {
+          "supermarketId": "greenbasket",
+          "regularPrice": 2.49
+        },
+        {
+          "supermarketId": "corner-fresh",
+          "regularPrice": 2.89
+        }
+      ]
+    }
+  ]
+}

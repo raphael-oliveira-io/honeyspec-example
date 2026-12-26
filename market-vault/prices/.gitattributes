@@ -1,0 +1,2 @@
+# prices.json is compared byte for byte with what the app writes, so git must not change its line endings.
+prices.json text eol=lf

@@ -1,0 +1,9 @@
+# Obsidian: each person's open tabs and layout
+.obsidian/workspace*.json
+.trash/
+
+# .NET build output
+bin/
+obj/
+.vs/
+TestResults/
