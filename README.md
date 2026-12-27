@@ -1,6 +1,6 @@
-# sdd-vault example
+# Honeyspec example
 
-A finished example of a vault made with [sdd-vault](https://github.com/RaphaeLogico/sdd-vault), a Claude Code plugin that links the specs, tickets and decisions of one or more repos in a single Obsidian vault. The notes follow the workflow of [Matt Pocock's skills](https://github.com/mattpocock/skills).
+A finished example of a vault made with [Honeyspec](https://github.com/RaphaeLogico/honeyspec), a Claude Code plugin that links the specs, tickets and decisions of one or more repos in a single Obsidian vault. The notes follow the workflow of [Matt Pocock's skills](https://github.com/mattpocock/skills).
 
 The system is called Market and has two small .NET projects:
 
@@ -42,7 +42,7 @@ To write `prices.json` again, run `dotnet run --project src/Prices` in `market-v
 
 In a real vault, `prices` and `shopping` are separate git repos, each with its own history. Here they are plain folders in one repo, so that a single clone gets everything. That is why the notes call them repos.
 
-To start your own vault, follow [the plugin's README](https://github.com/RaphaeLogico/sdd-vault#set-up-a-vault) instead of copying this one.
+To start your own vault, follow [the plugin's README](https://github.com/RaphaeLogico/honeyspec#set-up-a-vault) instead of copying this one.
 
 ## License
 

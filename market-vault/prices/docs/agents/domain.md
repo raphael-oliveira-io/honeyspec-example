@@ -34,7 +34,7 @@ If your output contradicts an existing ADR, surface it explicitly rather than si
 
 > _Contradicts ADR-0007 (event-sourced orders), but worth reopening because…_
 
-<!-- sdd-vault:begin -->
+<!-- honeyspec:begin -->
 ## System context (Market)
 
 This repo is one project of the Market system. Before exploring, also read:
@@ -62,4 +62,4 @@ This repo lives in an Obsidian vault. Follow `../_Hub/Note-Conventions.md`. The 
   Right below the title: `Back to [[prices]]`. Every new ADR goes into the "Decisions" list of `docs/prices.md`.
   When a new ADR replaces an old one, do not delete the old one (the ADR format says to): set its `status: superseded` and add `superseded-by: "[[<new ADR>]]"`, so the links to it keep working.
 - **`GLOSSARY.md`:** keeps its name and structure, with frontmatter `note-type: glossary`, `project: prices`, `tags: [glossary, prices]`, `created: YYYY-MM-DD`. Right below the title: `Back to [[prices]] · [[System Glossary]]`.
-<!-- sdd-vault:end -->
+<!-- honeyspec:end -->

@@ -1,12 +1,12 @@
-/* Written by sdd-vault: hides code folders from Obsidian's file explorer. The folders themselves are not changed.
-   Change it with the setup-sdd-vault skill, or turn it off in Settings → Appearance → CSS snippets. */
+/* Written by honeyspec: hides code folders from Obsidian's file explorer. The folders themselves are not changed.
+   Change it with the setup-honeyspec skill, or turn it off in Settings → Appearance → CSS snippets. */
 
-/* sdd-vault:begin prices */
+/* honeyspec:begin prices */
 /* prices: only docs are shown */
 .nav-folder:not(.mod-root):has(> .nav-folder-title[data-path^="prices/"]:not([data-path="prices/docs"]):not([data-path^="prices/docs/"])) { display: none; }
-/* sdd-vault:end prices */
+/* honeyspec:end prices */
 
-/* sdd-vault:begin shopping */
+/* honeyspec:begin shopping */
 /* shopping: only docs are shown */
 .nav-folder:not(.mod-root):has(> .nav-folder-title[data-path^="shopping/"]:not([data-path="shopping/docs"]):not([data-path^="shopping/docs/"])) { display: none; }
-/* sdd-vault:end shopping */
+/* honeyspec:end shopping */
